@@ -8,4 +8,4 @@ Creating a Tab is simple as it should be
 > AtomosCore = loadstring(game:HttpGet("https://raw.githubusercontent.com/DivineEntity01/Atomosphere/main/AtomosphereMain.lua", true))()                                           
 > sdasd
 
-`AtomosCore = loadstring(game:HttpGet("https://raw.githubusercontent.com/DivineEntity01/Atomosphere/main/AtomosphereMain.lua", true))()                                                              `
+`AtomosCore = loadstring(game:HttpGet("https://raw.githubusercontent.com/DivineEntity01/Atomosphere/main/AtomosphereMain.lua", true))()`                               
